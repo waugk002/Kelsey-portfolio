@@ -1,6 +1,7 @@
 <!DOCTYPE HTML>
 <html>
 <head>
+	<meta charset="UTF-8">
 	<title>Contact</title>
 
 	<!--[if lt IE 9]>
@@ -97,7 +98,7 @@
         <h1>Send me a message</h1>
     <div id="contact">
         <!-- Start Contact Form -->
-<form role="form" class="contact-form" data-toggle="validator" method="post" action="contactForm.php">
+<form id="contact-form" role="form" class="contact-form" method="post" action="https://formspree.io/f/meakqjvr">
   <div class="form-group">
     <div class="controls">
       <input  name="name" type="text" id="name" class="form-control" placeholder="Name" required data-error="Please enter your name">
@@ -112,7 +113,7 @@
   </div>
   <div class="form-group">
     <div class="controls">
-      <input name="subject" type="text" id="msg_subject" class="form-control" placeholder="Subject" required data-error="Please enter your message subject">
+      <input name="subject" type="text" id="msg_subject" class="form-control" placeholder="Subject">
       <div class="help-block with-errors"></div>
     </div>
   </div>
@@ -124,7 +125,7 @@
   </div>
 
   <button type="submit" id="submit" class="btn btn-effect"><i class="fa fa-check"></i> Send Message</button>
-  <div id="msgSubmit" class="h3 text-center hidden"></div> 
+  <div id="msgSubmit" class="h3 text-center" role="status" aria-live="polite" hidden></div>
   <div class="clearfix"></div>   
 
 </form>     
@@ -145,6 +146,40 @@
     </div>
         
 </div>
+<script>
+  (function () {
+    var form = document.getElementById("contact-form");
+    var status = document.getElementById("msgSubmit");
+    var submitButton = document.getElementById("submit");
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+      status.hidden = true;
+      status.textContent = "";
+      submitButton.disabled = true;
+
+      fetch(form.action, {
+        method: "POST",
+        body: new FormData(form),
+        headers: { Accept: "application/json" }
+      })
+        .then(function (response) {
+          if (!response.ok) {
+            throw new Error("Form submission failed");
+          }
+          form.reset();
+          status.textContent = "Thanks for your message! I'll be in touch soon.";
+        })
+        .catch(function () {
+          status.textContent = "Sorry, your message could not be sent. Please try again or email me directly.";
+        })
+        .finally(function () {
+          status.hidden = false;
+          submitButton.disabled = false;
+        });
+    });
+  }());
+</script>
 </body>
 
 </html>
