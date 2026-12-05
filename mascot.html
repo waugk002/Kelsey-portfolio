@@ -1,0 +1,249 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+	<title>Mascot Madness Club</title>
+
+	<!--[if lt IE 9]>
+		<script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+	<![endif]-->
+	
+	<link href="styles.css" rel="stylesheet" type="text/css" />
+    <link rel="stylesheet" href="https://use.typekit.net/lpw8tvs.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.0/animate.min.css">
+    
+    <link rel="icon" type="image/png" href="favicon_package_v0.16/favicon.ico">
+    
+    <link rel="apple-touch-icon" sizes="152x152" href="favicon_package_v0.16/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon_package_v0.16/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="favicon_package_v0.16/favicon-16x16.png">
+<link rel="manifest" href="favicon_package_v0.16/site.webmanifest">
+<link rel="mask-icon" href="favicon_package_v0.16/safari-pinned-tab.svg" color="#5bbad5">
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="theme-color" content="#ffffff">
+    
+    <meta name="viewport" content="width=device-width"> 
+    
+    
+            <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
+    
+    <script type="text/javascript">
+        
+	$(document).ready(function(){
+        $(".nav ul").slideToggle(0);
+        
+        $(".ham").show();
+        $(".close").hide();
+        $(".ham").click(function(){
+            $(".close").show();
+            $(".ham").hide();
+//		 slide up/down
+        $(".nav ul").slideToggle(1000);
+		
+	   });
+        
+        $(".close").click(function(){
+            $(".nav ul").slideToggle(1000);
+            $(".close").hide();
+            $(".ham").show();  
+        });
+	});
+
+
+    
+    </script>
+    
+    
+    <script>
+        var slideIndex = 1;
+showSlides(slideIndex);
+
+// Next/previous controls
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+// Thumbnail image controls
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  var i;
+  var slides = document.getElementsByClassName("mySlides");
+  var dots = document.getElementsByClassName("dot");
+  if (n > slides.length) {slideIndex = 1} 
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+      slides[i].style.display = "none"; 
+  }
+  for (i = 0; i < dots.length; i++) {
+      dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block"; 
+  dots[slideIndex-1].className += " active";
+}
+    </script>
+    
+    
+     <!-- cdnjs -->
+    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.9/jquery.lazy.min.js"></script>
+    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.9/jquery.lazy.plugins.min.js"></script>
+                
+    <script>
+        
+    $(function() {
+        $('.lazy').Lazy();
+    });
+ 
+    </script>
+    
+    
+    
+</head>
+
+<body>
+    <div id="liverContainer">
+<header class="liver">
+    <div id="top">
+        <div id="liverLogo">
+            <a href="index.html"><img src="images/SVG/Asset%202.svg"></a>
+        </div>
+        <div class="wrapper">
+         <div class="ham">
+                <img src="images/1x/ham.png">
+            </div>
+            <div class="close" style="display: none">
+                <img src="images/1x/close.png">
+            </div>
+            
+        </div>
+        <nav class="liver">
+            <ul>
+                <li><a href="index.html#secondPage">Work</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </div> 
+</header>
+    <div class="nav">
+                <ul>
+                <li><a href="index.html#secondPage">Work</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+        
+        
+    <div id="project">
+        <div id="title">
+            <h1>Mascot Madness Club</h1>
+        </div>
+        <div id="hero">
+            <img class="lazy" src="images/mascot/mascot.jpg">
+        </div>
+        <p>
+            Everyone at some point in their life has come in contact with a mascot but not everyone has experienced life on the inside. This 360 campaign is for mascots of any shape and size to come together and be a part of the Mascot Madness Club. By using club merchandise, social media and a coded website this encourages mascots to connect and share their stories.
+        </p>
+       <div id="but"> <a href="http://kucdinteractive.com/kwaughen/internship/kw_internSite/" target="_blank">View website</a></div>
+        <div id="column">
+            <div id="left">
+                <img class="lazy" src="images/mascot/towel.jpg">
+            </div>
+            <div id="right">
+                <img class="lazy" src="images/mascot/hat.jpg">
+            </div>
+        </div>
+        
+        <!-- Slideshow container -->
+<div class="slideshow-container">
+
+  <div class="mySlides fade animated fadeIn" style="display: block">
+    <img class="lazy" src="images/mascot/bottle.jpg"
+         style="width: 100%">
+  </div>
+
+  <div class="mySlides fade animated fadeIn" style="display: none">
+    <img class="lazy" src="images/mascot/mascotTweet1.png" style="width:55.5%">
+  </div>
+
+  <div class="mySlides fade animated fadeIn" style="display: none">
+    <img class="lazy" src="images/mascot/mascotTweet2.png" style="width:55.5%; margin: auto">
+  </div>
+    
+    <div class="mySlides fade animated fadeIn" style="display: none">
+    <img class="lazy" src="images/mascot/mascotTweet3.png" style="width:55.5%; margin: auto">
+  </div>
+    
+    <div class="mySlides fade animated fadeIn" style="display: none">
+    <img class="lazy" src="images/mascot/mascotTweet4.png" style="width:55.5%; margin: auto">
+  </div>
+    
+    <div class="mySlides fade animated fadeIn" style="display: none">
+    <img class="lazy" src="images/dev/dev.png" style="width:100%; margin: auto">
+  </div>
+    
+    <div class="mySlides fade animated fadeIn" style="display: none">
+    <img class="lazy" src="images/dev/mascot/Scan%20(1).jpeg" style="width:53%; margin: auto">
+  </div>
+    
+    <div class="mySlides fade animated fadeIn" style="display: none">
+    <img class="lazy" src="images/dev/mascot/Scan%202.jpeg" style="width:49.5%; margin: auto">
+  </div>
+    
+    <div class="mySlides fade animated fadeIn" style="display: none">
+    <img class="lazy" src="images/dev/mascot/Scan%203.jpeg" style="width:87.5%; margin: auto">
+  </div>
+    
+    <div class="mySlides fade animated fadeIn" style="display: none">
+    <img class="lazy" src="images/dev/mascot/Scan%204.jpeg" style="width:89.5%; margin: auto">
+  </div>
+    
+    <div class="mySlides fade animated fadeIn" style="display: none">
+    <img class="lazy" src="images/dev/mascot/Scan%205.jpeg" style="width:90.5%; margin: auto">
+  </div>
+    
+    <div class="mySlides fade animated fadeIn" style="display: none">
+    <img class="lazy" src="images/dev/mascot/Scan%206.jpeg" style="width:84%; margin: auto">
+  </div>
+    
+
+  <!-- Next and previous buttons -->
+  <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+  <a class="next" onclick="plusSlides(1)">&#10095;</a>
+</div>
+<br>
+
+<!-- The dots/circles -->
+<div style="text-align:center">
+  <span class="dot" onclick="currentSlide(1)"></span> 
+  <span class="dot" onclick="currentSlide(2)"></span> 
+  <span class="dot" onclick="currentSlide(3)"></span> 
+    <span class="dot" onclick="currentSlide(4)"></span>
+    <span class="dot" onclick="currentSlide(5)"></span>
+    <span class="dot" onclick="currentSlide(6)"></span>
+    <span class="dot" onclick="currentSlide(7)"></span>
+    <span class="dot" onclick="currentSlide(8)"></span>
+    <span class="dot" onclick="currentSlide(9)"></span>
+    <span class="dot" onclick="currentSlide(10)"></span>
+    <span class="dot" onclick="currentSlide(11)"></span>
+    <span class="dot" onclick="currentSlide(12)"></span>
+ 
+</div>
+    </div>
+        <footer>
+            <div id="options">
+                <div id="home">
+                    <h2><a href="index.html#secondPage">Home</a></h2>
+                </div>
+                <div id="new">
+                    <h2><a href="lahua.html">Next Project</a></h2>
+                </div>
+            </div>
+        </footer>
+</div>
+</body>
+
+</html>
