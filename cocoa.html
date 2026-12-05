@@ -1,132 +1,55 @@
-<!DOCTYPE HTML>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-	<title>Cocoa Diner</title>
-
-	<!--[if lt IE 9]>
-		<script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-	<![endif]-->
-	
-	<link href="styles.css" rel="stylesheet" type="text/css" />
-    <link rel="stylesheet" href="https://use.typekit.net/lpw8tvs.css">
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.0/animate.min.css">
-    
-    <link rel="apple-touch-icon" sizes="152x152" href="/apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon_package_v0.16/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="favicon_package_v0.16/favicon-16x16.png">
-<link rel="manifest" href="favicon_package_v0.16/site.webmanifest">
-<link rel="mask-icon" href="favicon_package_v0.16/safari-pinned-tab.svg" color="#5bbad5">
-<meta name="msapplication-TileColor" content="#da532c">
-<meta name="theme-color" content="#ffffff">
-    
-    <meta name="viewport" content="width=device-width"> 
-    
-    
-            <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
-    
-    <script type="text/javascript">
-        
-	$(document).ready(function(){
-        $(".nav ul").slideToggle(0);
-        
-        $(".ham").show();
-        $(".close").hide();
-        $(".ham").click(function(){
-            $(".close").show();
-            $(".ham").hide();
-//		 slide up/down
-        $(".nav ul").slideToggle(1000);
-		
-	   });
-        
-        $(".close").click(function(){
-            $(".nav ul").slideToggle(1000);
-            $(".close").hide();
-            $(".ham").show();  
-        });
-	});
-
-
-    
-    </script>
-    
-    
-    
-    <!-- cdnjs -->
-    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.9/jquery.lazy.min.js"></script>
-    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.9/jquery.lazy.plugins.min.js"></script>
-                
-    <script>
-        
-    $(function() {
-        $('.lazy').Lazy();
-    });
- 
-    </script>
-    
-    
-    
-    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cocoa Diner website redesign by Kelsey Waughen.">
+  <title>Cocoa Diner | Kelsey Waughen</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="project.css">
+  <script src="navigation.js" defer></script>
 </head>
-
 <body>
-    <div id="liverContainer">
-<header class="liver">
-    <div id="top">
-        <div id="liverLogo">
-            <a href="index.html"><img src="images/SVG/Asset%202.svg"></a>
-        </div>
-        <div class="wrapper">
-         <div class="ham">
-                <img src="images/1x/ham.png">
-            </div>
-            <div class="close" style="display: none">
-                <img src="images/1x/close.png">
-            </div>
-            
-        </div>
-        <nav class="liver">
-            <ul>
-                <li><a href="index.html#9thPage">Work</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </div> 
-</header>
-        <div class="nav">
-                <ul>
-                <li><a href="index.html#9thPage">Work</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                </ul>
-            </div>
-        
-    <div id="project">
-        <div id="title">
-            <h1>Cocoa Diner</h1>
-        </div>
-        <div id="hero">
-            <img class="lazy" src="images/cocoa/cocoa.jpg">
-        </div>
-        <p>
-           Who doesn't enjoy eating at a small town, old fashioned diner. The Cocoa Diner is a restaurant located in Hershey PA. It's an old fashioned diner that serves the best and finest Dinner, lunch, breakfast, smoothies and homemade cakes. This website redesign simplified the UX/UI design for customers to easily navigate the site, but also keeping to the diner look and feel.
-        </p>
-       <div id="but"> <a href="http://kucdinteractive.com/kwaughen/cocoaRestaurant/" target="_blank">View website</a></div>
-        
-    </div>
-        <footer>
-            <div id="options">
-                <div id="home">
-                    <h2><a href="index.html#9thPage">Home</a></h2>
-                </div>
-                <div id="new">
-                    <h2><a href="artificial.html">Next Project</a></h2>
-                </div>
-            </div>
-        </footer>
-</div>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Kelsey Waughen, home"><span>KW<span class="lettermark-period">.</span></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-navigation">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+    <nav id="site-navigation" class="primary-nav" aria-label="Main navigation">
+      <a href="index.html#experience">Experience</a><a href="index.html#analytics">Data &amp; Analytics</a><a href="index.html#creative-work">Creative Work</a><a href="about.html">About</a><a class="nav-contact" href="contact.html">Contact <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+  <main class="project-page" id="main-content" tabindex="-1">
+    <section class="project-heading section-wrap" aria-labelledby="project-title">
+      <a class="project-back" href="index.html#creative-work"><span aria-hidden="true">←</span> Back to creative work</a>
+      <p class="eyebrow project-eyebrow">Selected Creative Work <span aria-hidden="true">/</span> 02</p>
+      <h1 id="project-title">Cocoa Diner</h1>
+      <p class="project-subtitle">A neighborhood diner, made easier to explore.</p>
+      <dl class="project-meta">
+        <div><dt>Project type</dt><dd>Website redesign</dd></div>
+        <div><dt>Discipline</dt><dd>UX/UI design</dd></div>
+        <div><dt>Deliverable</dt><dd>Website design</dd></div>
+      </dl>
+    </section>
+    <figure class="project-artwork section-wrap"><img class="project-media project-media--landscape" src="images/cocoa/cocoa.jpg" alt="Cocoa Diner website redesign"></figure>
+    <section class="project-overview section-wrap" aria-labelledby="overview-title">
+      <div class="overview-heading"><p class="eyebrow">Project overview</p><h2 id="overview-title">A familiar diner with a simpler digital experience.</h2></div>
+      <div class="overview-copy">
+        <p>A website redesign for the Cocoa Diner, a Hershey, Pennsylvania restaurant serving breakfast, lunch, dinner, smoothies, and homemade cakes. The work simplifies navigation while retaining the diner’s old-fashioned character.</p>
+        <a class="contact-button" href="http://kucdinteractive.com/kwaughen/cocoaRestaurant/" target="_blank" rel="noopener noreferrer">View website <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <nav class="project-navigation section-wrap" aria-label="Project navigation">
+      <a href="food.html"><span class="project-arrow" aria-hidden="true">←</span><span>Previous project: Whole Foods Market</span></a>
+      <a href="mascot.html"><span>Next project: Mascot Madness Club</span><span class="project-arrow" aria-hidden="true">→</span></a>
+    </nav>
+  </main>
+  <footer class="site-footer section-wrap"><span>© Kelsey Waughen</span><a href="index.html">Back to home ↑</a></footer>
 </body>
-
 </html>

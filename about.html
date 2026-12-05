@@ -1,134 +1,124 @@
-<!DOCTYPE HTML>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-	<title>About Me</title>
-
-	<!--[if lt IE 9]>
-		<script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-	<![endif]-->
-	
-	<link href="styles.css" rel="stylesheet" type="text/css" />
-    
-    <link rel="stylesheet" href="https://use.typekit.net/lpw8tvs.css">
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.0/animate.min.css">
-    
-    <link rel="icon" type="image/png" href="favicon_package_v0.16/favicon.ico">
-    
-    <link rel="apple-touch-icon" sizes="152x152" href="favicon_package_v0.16/apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon_package_v0.16/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="favicon_package_v0.16/favicon-16x16.png">
-<link rel="manifest" href="favicon_package_v0.16/site.webmanifest">
-<link rel="mask-icon" href="favicon_package_v0.16/safari-pinned-tab.svg" color="#5bbad5">
-<meta name="msapplication-TileColor" content="#da532c">
-<meta name="theme-color" content="#ffffff">
-    
-    <meta name="viewport" content="width=device-width"> 
-    
-        
-            <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
-    
-    <script type="text/javascript">
-        
-	$(document).ready(function(){
-        $(".nav ul").slideToggle(0);
-        
-        $(".ham").show();
-        $(".close").hide();
-        $(".ham").click(function(){
-            $(".close").show();
-            $(".ham").hide();
-//		 slide up/down
-        $(".nav ul").slideToggle(1000);
-		
-	   });
-        
-        $(".close").click(function(){
-            $(".nav ul").slideToggle(1000);
-            $(".close").hide();
-            $(".ham").show();  
-        });
-	});
-
-
-    
-    </script>
-    
-    <!-- cdnjs -->
-    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.9/jquery.lazy.min.js"></script>
-    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.9/jquery.lazy.plugins.min.js"></script>
-                
-    <script>
-        
-    $(function() {
-        $('.lazy').Lazy();
-    });
- 
-    </script>
-
-    
-    
-    
-    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Kelsey Waughen’s background in Walt Disney World park operations, computer science, and communication design.">
+  <title>About | Kelsey Waughen</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="about.css">
+  <script src="navigation.js" defer></script>
 </head>
-
 <body>
-    <div id="liverContainer">
-<header class="liver">
-    <div id="top">
-        <div id="liverLogo">
-            <a href="index.html"><img src="images/SVG/Asset%202.svg"></a>
-        </div>
-        <div class="wrapper">
-         <div class="ham">
-                <img src="images/1x/ham.png">
-            </div>
-            <div class="close" style="display: none">
-                <img src="images/1x/close.png">
-            </div>
-            
-        </div>
-        <nav class="liver">
-            <ul>
-                <li><a href="index.html">Work</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </div> 
-</header>
-        <div class="nav">
-                <ul>
-                <li><a href="index.html">Work</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                </ul>
-            </div>
-                                
-        
-        <div id="title">
-            <h1>About Me</h1>
-        </div>
-    <div id="projectText">
-        <div id="leftText">
-            <img class="lazy" src="images/avalanche.jpg">
-        </div>
-        <div id="rightText">
-            <p class="text">
-                A May 2019 graduate of Kutztown University of Pennsylvania with a BFA in Communications Design concentrating in Advertising and Interactive Design aiming to use my creativity and conceptualization of clients' messages to communicate to the audience with a creative and powerful design. Both of these concentrations allow me to be creative and be able to design and conceptualize the story, idea, or campaign the client is trying to communicate. This solution can drive a successful transmission of information from the client to their audience. 
-                <br><br>
-                This past Summer, I worked as a part time employee at Hersheypark as a contracted professional performer. I gained stronger networking skills as it provided me the opportunity to work with people from all across the country and with various backgrounds and experiences. Also, as a performer I gained the discipline and showmanship which helps me engage with my community as my school's mascot. Currently, I am Kutztown University's mascot Avalanche, the Golden Bear.
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Kelsey Waughen, home">
+      <span>KW<span class="lettermark-period">.</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-navigation">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+    <nav id="site-navigation" class="primary-nav" aria-label="Main navigation">
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#analytics">Data &amp; Analytics</a>
+      <a href="index.html#creative-work">Creative Work</a>
+      <a href="about.html" aria-current="page">About</a>
+      <a class="nav-contact" href="contact.html">Contact <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
 
+  <main class="about-page" id="main-content" tabindex="-1">
+    <section class="about-hero section-wrap" id="about-top" aria-labelledby="about-title">
+      <p class="eyebrow">A little about me</p>
+      <h1 id="about-title">Where analytical thinking meets creative problem-solving.</h1>
+      <p class="about-intro">My background brings together business operations, computer science, and communication design — three disciplines that shape how I approach problems and communicate solutions.</p>
+    </section>
 
-            </p>            
+    <section class="about-section journey section-wrap" aria-labelledby="journey-title">
+      <div class="about-section-label">
+        <p class="eyebrow">My professional journey</p>
+        <h2 id="journey-title" class="about-section-title">Experience across disciplines.</h2>
+      </div>
+      <div class="journey-copy">
+        <p>I began my academic journey in Communication Design, developing a foundation in visual storytelling, information organization, and user-centered problem-solving.</p>
+        <p>My professional experience at Walt Disney World has strengthened my understanding of operational efficiency, procedural compliance, quality assurance, and collaborative problem-solving. As a former trainer, I supported the development of more than 150 Cast Members and helped develop fellow trainers. I also identified discrepancies in operational documentation and communicated them to leadership.</p>
+        <p>Earning my bachelor's degree in Computer Science expanded my technical foundation and strengthened my interest in structured problem-solving.</p>
+        <p>I'm now bringing these experiences together as I transition into data analytics, developing my SQL skills and exploring how data can support better business decisions.</p>
+      </div>
+    </section>
+
+    <section class="about-section education section-wrap" aria-labelledby="education-title">
+      <div class="about-section-label">
+        <p class="eyebrow">Education</p>
+        <h2 id="education-title" class="about-section-title">Two complementary foundations.</h2>
+      </div>
+      <div class="education-grid">
+        <article class="education-item">
+          <h3 class="education-degree"><span>B.S.</span><span>Computer Science</span></h3>
+          <div class="education-meta">
+            <span class="education-school">Wilmington University</span>
+            <span class="education-year">2024</span>
+          </div>
+        </article>
+        <article class="education-item">
+          <h3 class="education-degree"><span>B.F.A.</span><span>Communication Design</span></h3>
+          <div class="education-meta">
+            <span class="education-school">Kutztown University of Pennsylvania</span>
+            <span class="education-year">2019</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-section development section-wrap" aria-labelledby="development-title">
+      <div class="about-section-label">
+        <p class="eyebrow">Professional development</p>
+        <h2 id="development-title" class="about-section-title">Continuing to learn.</h2>
+      </div>
+      <ul class="development-list">
+        <li><span>DataCamp — Associate Data Analyst in SQL</span><span class="development-status">In progress</span></li>
+        <li><span>DataCamp — SQL Fundamentals</span><span class="development-status">In progress</span></li>
+      </ul>
+    </section>
+
+    <section class="about-section strengths section-wrap" aria-labelledby="strengths-title">
+      <div class="about-section-label">
+        <p class="eyebrow">What I bring</p>
+        <h2 id="strengths-title" class="about-section-title">A practical, people-centered approach.</h2>
+      </div>
+      <ul class="strength-list">
+        <li>Operational problem-solving</li>
+        <li>Quality assurance and procedural compliance</li>
+        <li>Training and communication</li>
+        <li>Visual communication and information design</li>
+        <li>Structured and analytical thinking</li>
+        <li>Cross-functional collaboration</li>
+      </ul>
+    </section>
+
+    <section class="about-next section-wrap" aria-labelledby="next-title">
+      <p class="eyebrow">What's next</p>
+      <div class="next-content">
+        <div>
+          <h2 id="next-title">Turning information into understanding.</h2>
+          <p>I'm pursuing opportunities in data analytics, business intelligence, and operations where I can combine my professional experience, technical education, and visual communication background to solve meaningful business problems.</p>
         </div>
-</div>
-        <div id="resume">
-            <a href="kw-resume.pdf" target="_blank">
-          <button class="pdf">Resume</button>
-                </a>
+        <div class="next-actions">
+          <a class="contact-button" href="contact.html">Get in touch <span aria-hidden="true">↗</span></a>
+          <a class="resume-button" href="resume.pdf" target="_blank" rel="noopener noreferrer">View Resume <span aria-hidden="true">↗</span></a>
         </div>
-    </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer section-wrap">
+    <span>© Kelsey Waughen</span>
+    <a href="index.html">Back to home ↑</a>
+  </footer>
 </body>
-
 </html>

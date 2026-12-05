@@ -1,185 +1,126 @@
-<!DOCTYPE HTML>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-	<meta charset="UTF-8">
-	<title>Contact</title>
-
-	<!--[if lt IE 9]>
-		<script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-	<![endif]-->
-	
-	<link href="styles.css" rel="stylesheet" type="text/css" />
-    <link rel="stylesheet" href="https://use.typekit.net/lpw8tvs.css">
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.0/animate.min.css">
-    
-    <link rel="icon" type="image/png" href="favicon_package_v0.16/favicon.ico">
-    
-    <link rel="apple-touch-icon" sizes="152x152" href="favicon_package_v0.16/apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon_package_v0.16/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="favicon_package_v0.16/favicon-16x16.png">
-<link rel="manifest" href="favicon_package_v0.16/site.webmanifest">
-<link rel="mask-icon" href="favicon_package_v0.16/safari-pinned-tab.svg" color="#5bbad5">
-<meta name="msapplication-TileColor" content="#da532c">
-<meta name="theme-color" content="#ffffff">
-    
-    <meta name="viewport" content="width=device-width">
-    
-    
-            <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
-    
-    <script type="text/javascript">
-        
-	$(document).ready(function(){
-        $(".nav ul").slideToggle(0);
-        
-        $(".ham").show();
-        $(".close").hide();
-        $(".ham").click(function(){
-            $(".close").show();
-            $(".ham").hide();
-//		 slide up/down
-        $(".nav ul").slideToggle(1000);
-		
-	   });
-        
-        $(".close").click(function(){
-            $(".nav ul").slideToggle(1000);
-            $(".close").hide();
-            $(".ham").show();  
-        });
-	});
-
-
-    
-    </script>
-    
-    
-    
-    
-    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with Kelsey Waughen about opportunities in data analytics, business intelligence, and operations.">
+  <title>Contact | Kelsey Waughen</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="contact.css">
+  <script src="navigation.js" defer></script>
 </head>
-
 <body>
-    <div id="liverContainer">
-<header class="liver">
-    <div id="top">
-        <div id="liverLogo">
-            <a href="index.html"><img src="images/SVG/Asset%202.svg"></a>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Kelsey Waughen, home">
+      <span>KW<span class="lettermark-period">.</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-navigation">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+    <nav id="site-navigation" class="primary-nav" aria-label="Main navigation">
+      <a href="index.html#experience">Experience</a>
+      <a href="index.html#analytics">Data &amp; Analytics</a>
+      <a href="index.html#creative-work">Creative Work</a>
+      <a href="about.html">About</a>
+      <a class="nav-contact" href="contact.html" aria-current="page">Contact <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main class="contact-page" id="main-content" tabindex="-1">
+    <section class="contact-layout section-wrap" aria-labelledby="contact-title">
+      <div class="contact-copy">
+        <p class="eyebrow">Get in touch</p>
+        <h1 id="contact-title">Let's start a conversation.</h1>
+        <p class="contact-intro">I'm interested in opportunities in data analytics, business intelligence, and operations. Whether you have an opportunity, a question, or simply want to connect, I'd love to hear from you.</p>
+
+        <div class="contact-social">
+          <h2>Find me elsewhere</h2>
+          <ul class="social-links">
+            <li><a href="https://www.linkedin.com/in/kelsey-waughen/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a></li>
+            <li><a href="https://github.com/waugk002" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a></li>
+            <li><a href="resume.pdf" target="_blank" rel="noopener noreferrer">Resume (PDF) <span aria-hidden="true">↗</span></a></li>
+          </ul>
         </div>
-        <div class="wrapper">
-         <div class="ham">
-                <img src="images/1x/ham.png">
-            </div>
-            <div class="close" style="display: none">
-                <img src="images/1x/close.png">
-            </div>
-            
+      </div>
+
+      <form id="contact-form" class="contact-form" method="post" action="https://formspree.io/f/meakqjvr">
+        <div class="form-field">
+          <label for="name">Name</label>
+          <input name="name" type="text" id="name" placeholder="Your name" autocomplete="name" required>
         </div>
-        <nav class="liver">
-            <ul>
-                <li><a href="index.html">Work</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </div> 
-</header>
-        <div class="nav">
-                <ul>
-                <li><a href="index.html">Work</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                </ul>
-            </div>
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input name="email" type="email" id="email" placeholder="Your email address" autocomplete="email" required>
+        </div>
+        <div class="form-field form-field-wide">
+          <label for="msg_subject">Subject <span>(optional)</span></label>
+          <input name="subject" type="text" id="msg_subject" placeholder="What would you like to discuss?">
+        </div>
+        <div class="form-field form-field-wide">
+          <label for="message">Message</label>
+          <textarea name="message" id="message" rows="6" placeholder="Write your message" required></textarea>
+        </div>
+        <div class="form-actions form-field-wide">
+          <button type="submit" id="submit" class="contact-button">Send message <span aria-hidden="true">↗</span></button>
+          <div id="msgSubmit" class="contact-status" role="status" aria-live="polite" hidden></div>
+        </div>
+      </form>
+    </section>
+  </main>
 
-        
-        
-        <h1>Send me a message</h1>
-    <div id="contact">
-        <!-- Start Contact Form -->
-<form id="contact-form" role="form" class="contact-form" method="post" action="https://formspree.io/f/meakqjvr">
-  <div class="form-group">
-    <div class="controls">
-      <input  name="name" type="text" id="name" class="form-control" placeholder="Name" required data-error="Please enter your name">
-      <div class="help-block with-errors"></div>
-    </div>
-  </div>
-  <div class="form-group">
-    <div class="controls">
-      <input name="email" type="email" class="email form-control" id="email" placeholder="Email" required data-error="Please enter your email">
-      <div class="help-block with-errors"></div>
-    </div>
-  </div>
-  <div class="form-group">
-    <div class="controls">
-      <input name="subject" type="text" id="msg_subject" class="form-control" placeholder="Subject">
-      <div class="help-block with-errors"></div>
-    </div>
-  </div>
-  <div class="form-group">
-    <div class="controls">
-      <textarea name="message" id="message" rows="7" placeholder="Message" class="form-control" required data-error="Write your message"></textarea>
-      <div class="help-block with-errors"></div>
-    </div>  
-  </div>
+  <footer class="site-footer section-wrap">
+    <span>© Kelsey Waughen</span>
+    <a href="index.html">Back to home ↑</a>
+  </footer>
 
-  <button type="submit" id="submit" class="btn btn-effect"><i class="fa fa-check"></i> Send Message</button>
-  <div id="msgSubmit" class="h3 text-center" role="status" aria-live="polite" hidden></div>
-  <div class="clearfix"></div>   
+  <script>
+    (function () {
+      var form = document.getElementById("contact-form");
+      var status = document.getElementById("msgSubmit");
+      var submitButton = document.getElementById("submit");
+      var useNativeSubmission = window.location.protocol === "file:" ||
+        typeof window.fetch !== "function" || typeof window.FormData !== "function";
 
-</form>     
-<!-- End Contact Form -->
-        
-<!--
-    <form id="contact-form" method="post" action="">
-        <imput name="name" type="text" class="form-control" placeholder="Your Name"></imput> 
-        
-        <imput name="email" type="text" class="form-control" placeholder="Your Email"></imput> 
-        
-        <textarea name="message" class="form-control" placeholder="Message"></textarea> 
-    
-        <input type="submit" class="form-control submit" value="Submit">
-        
-    </form>   
--->
-    </div>
-        
-</div>
-<script>
-  (function () {
-    var form = document.getElementById("contact-form");
-    var status = document.getElementById("msgSubmit");
-    var submitButton = document.getElementById("submit");
+      form.addEventListener("submit", function (event) {
+        if (useNativeSubmission) {
+          return;
+        }
 
-    form.addEventListener("submit", function (event) {
-      event.preventDefault();
-      status.hidden = true;
-      status.textContent = "";
-      submitButton.disabled = true;
+        event.preventDefault();
+        status.hidden = true;
+        status.textContent = "";
+        status.removeAttribute("data-state");
+        submitButton.disabled = true;
 
-      fetch(form.action, {
-        method: "POST",
-        body: new FormData(form),
-        headers: { Accept: "application/json" }
-      })
-        .then(function (response) {
-          if (!response.ok) {
-            throw new Error("Form submission failed");
-          }
-          form.reset();
-          status.textContent = "Thanks for your message! I'll be in touch soon.";
+        fetch(form.action, {
+          method: "POST",
+          body: new FormData(form),
+          headers: { Accept: "application/json" }
         })
-        .catch(function () {
-          status.textContent = "Sorry, your message could not be sent. Please try again or email me directly.";
-        })
-        .finally(function () {
-          status.hidden = false;
-          submitButton.disabled = false;
-        });
-    });
-  }());
-</script>
+          .then(function (response) {
+            if (!response.ok) {
+              throw new Error("Form submission failed");
+            }
+            form.reset();
+            status.dataset.state = "success";
+            status.textContent = "Thanks for your message! I'll be in touch soon.";
+          })
+          .catch(function () {
+            status.dataset.state = "error";
+            status.textContent = "Sorry, your message could not be sent. Please try again in a moment.";
+          })
+          .finally(function () {
+            status.hidden = false;
+            submitButton.disabled = false;
+          });
+      });
+    }());
+  </script>
 </body>
-
 </html>

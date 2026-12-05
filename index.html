@@ -1,202 +1,176 @@
-<!DOCTYPE html>
-<html>
-
+<!doctype html>
+<html lang="en">
 <head>
-
-	<!--[if lt IE 9]>
-		<script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-	<![endif]-->
-	
-	<link href="styles.css" rel="stylesheet" type="text/css" />
-    <link rel="stylesheet" href="https://use.typekit.net/lpw8tvs.css">
-    <link rel="icon" type="image/png" href="favicon_package_v0.16/favicon.ico">
-    
-    
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.0/animate.min.css">
-    
-    <meta name="viewport" content="width=device-width">
-    
-	<title>Kelsey Waughen</title>
-
-
-
-	<link href="fullpage.css" rel="stylesheet" type="text/css"  />
-	<link href="examples.css" rel="stylesheet" type="text/css"  />
-    
-    <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
-    
-    <script type="text/javascript">
-        
-	$(document).ready(function(){
-        $("#nav ul").slideToggle(0);
-        
-        $("#ham").show();
-        $("#close").hide();
-        $("#ham").click(function(){
-            $("#close").show();
-            $("#ham").hide();
-//		 slide up/down
-        $("#nav ul").slideToggle(1000);
-		
-	   });
-        
-        $("#close").click(function(){
-            $("#nav ul").slideToggle(1000);
-            $("#close").hide();
-            $("#ham").show();  
-        });
-	});
-
-
-    
-    </script>
-    
-    <!-- cdnjs -->
-    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.9/jquery.lazy.min.js"></script>
-    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.9/jquery.lazy.plugins.min.js"></script>
-                
-    <script>
-        
-    $(function() {
-        $('.lazy').Lazy();
-    });
- 
-    </script>
-    
-	<style>
-
-	/* Centered texts in each section
-	* --------------------------------------- */
-	.section{
-		text-align:center;
-	}
- 
-	</style>
-    
-        
-
-
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Kelsey Waughen brings business operations experience to a growing data analytics practice, with strengths in problem-solving, process improvement, and training.">
+  <title>Kelsey Waughen | Business Operations &amp; Data Analytics</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="home.css">
+  <script src="navigation.js" defer></script>
 </head>
 <body>
-    <div id="container">
-        <div id="fixed">
-            <div id="logo">
-                <img src="images/SVG/Asset%202.svg">
-            </div>
-            <h2>Kelsey<br> Waughen</h2>
-            <div id="ham">
-                <img src="images/1x/ham.png">
-            </div>
-            <div id="close" style="display: none">
-                <img src="images/1x/close.png">
-            </div>
-            <div id="nav">
-                <ul>
-                <li><a href="index.html">Work</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                </ul>
-            </div>
-            
-            <nav id="main">
-                <ul>
-                    <li><a href="index.html">Work</a></li>
-                    <li><a href="about.html">About</a></li>
-                    <li><a href="contact.html">Contact</a></li>
-                </ul>
-            </nav>
-            
-    </div>
-        
-        
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Kelsey Waughen, home">
+      <span>KW<span class="lettermark-period">.</span></span>
+    </a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-navigation">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+    <nav id="site-navigation" class="primary-nav" aria-label="Main navigation">
+      <a href="#experience">Experience</a>
+      <a href="#analytics">Data &amp; Analytics</a>
+      <a href="#creative-work">Creative Work</a>
+      <a href="about.html">About</a>
+      <a class="nav-contact" href="contact.html">Contact <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
 
-        
-        
-            <div id="slider">
-                <div id="fullpage" style="width: 100%; float: right;">
-	<div class="section " id="section0">
-		<div class="intro">
-			<h3><a href="mascot.html">Mascot Madness Club</a></h3>
-			<a href="mascot.html"><img class="lazy" src="images/mascot/mascot.jpg"></a>
-		</div>
-	</div>
-	<div class="section" id="section1">
+  <main id="main-content" tabindex="-1">
+    <section class="hero section-wrap" id="home" aria-labelledby="hero-title">
+      <p class="eyebrow"><span class="eyebrow-mark" aria-hidden="true"></span>Business Operations <span aria-hidden="true">/</span> Data Analytics</p>
+      <p class="hero-name">Kelsey Waughen</p>
+      <h1 id="hero-title">Turning operational experience into <span>data-driven insights.</span></h1>
+      <div class="hero-bottom">
+        <p class="hero-intro">My background in operations at Walt Disney World has shaped how I approach problem-solving, process improvement, and quality assurance. With experience training more than 150 Cast Members, a B.S. in Computer Science, and a B.F.A. in Communication Design, I bring analytical thinking and visual communication to my transition into data analytics.</p>
+        <div class="hero-actions">
+          <a class="text-link" href="#experience">Explore my experience <span aria-hidden="true">↓</span></a>
+          <a class="resume-button" href="resume.pdf" target="_blank" rel="noopener noreferrer">View Resume <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+      <div class="hero-note"><span>Clear thinking.</span><span>Practical improvement.</span><span>Visual communication.</span></div>
+    </section>
 
-			<div class="intro">
-				<h3><a href="lahua.html">Lahua Juice</a></h3>
-				<a href="lahua.html"><img class="lazy" src="images/lahua/lahua.jpg"></a>
-			</div>
-		
+    <section class="experience section-wrap" id="experience" aria-labelledby="experience-title">
+      <div class="section-heading">
+        <p class="eyebrow">Professional experience</p>
+        <h2 id="experience-title">Making work clearer<br>and more effective.</h2>
+        <p class="experience-subtitle">Walt Disney World · Park Operations &amp; Training</p>
+      </div>
+      <div class="experience-grid">
+        <article class="experience-card">
+          <span class="card-index">01</span>
+          <h3>Operational excellence</h3>
+          <p class="experience-description">Supporting safe, efficient attraction operations through procedural compliance, real-time problem-solving, and attention to detail.</p>
+        </article>
+        <article class="experience-card">
+          <span class="card-index">02</span>
+          <h3>Quality assurance</h3>
+          <p class="experience-description">Reviewing operational documentation, identifying missing or inaccurate procedural information, and communicating discrepancies to leadership.</p>
+        </article>
+        <article class="experience-card training-card">
+          <span class="card-index">03</span>
+          <h3>Training &amp; development</h3>
+          <p class="experience-description">Supporting Cast Member development through operational training, feedback, and reinforcement of established procedures.</p>
+          <div class="training-metric">
+            <p class="training-number">150<span>+</span></p>
+            <p class="training-label">Cast Members trained</p>
+          </div>
+        </article>
+      </div>
+    </section>
 
-	</div>
-	<div class="section" id="section2">
-		<div class="intro">
-			<h3><a href="liver.html">The Regeneration</a></h3>
-            <a href="liver.html"><img class="lazy" src="images/livers/liver.png"></a>
-		</div>
-	</div>
-    <div class="section" id="section3">
-		<div class="intro">
-			<h3><a href="oreo.html">106 Ways to Celebrate</a></h3>
-            <a href="oreo.html"><img class="lazy" src="images/oreo/oreo.jpg"></a>
-		</div>
-	</div>
-    <div class="section" id="section4">
-		<div class="intro">
-			<h3><a href="ford.html">Safe Mode</a></h3>
-            <a href="ford.html"><img class="lazy" src="images/Example-Device-04.png"></a>
-		</div>
-	</div>
-    <div class="section" id="section5">
-		<div class="intro">
-            <h3><a href="food.html">Whole Foods</a></h3>
-            <a href="food.html"><img class="lazy" src="images/food.jpg"></a>
-		</div>
-	</div>
-    <div class="section" id="section6">
-		<div class="intro">
-            <h3><a href="nerds.html">No Rhyme or Reason Day <br>with Nerds</a></h3>
-            <a href="nerds.html"><img class="lazy" src="images/nerds/outdoorAd.jpg"></a>
-		</div>
-	</div>
-    <div class="section" id="section7">
-		<div class="intro">
-			<h3><a href="cocoa.html">Cocoa Diner</a></h3>
-            <a href="cocoa.html"><img class="lazy" src="images/cocoa/cocoa.jpg"></a>
-		</div>
-	</div>
-    <div class="section" id="section8">
-		<div class="intro poster">
-			<h3><a href="artificial.html">Artificial Reality</a></h3>
-            <a href="artificial.html"><img class="lazy" src="images/artificial/ai-poster1.jpg"></a>
-		</div>
-	</div>
-    <div class="section" id="section9">
-		<div class="intro">
-			<h3><a href="motion.html">Motion Graphics</a></h3>
-            <a href="motion.html">
-                <img class="lazy" src="images/motion/motion.png">
-            </a>
-		</div>
-	</div>
-</div>
+    <section class="analytics section-wrap" id="analytics" aria-labelledby="analytics-title">
+      <div class="analytics-panel">
+        <div class="analytics-copy">
+          <p class="eyebrow">Building on experience.</p>
+          <h2 id="analytics-title">Data &amp; Analytics</h2>
+          <p class="analytics-intro">I'm expanding my operations background through data analytics, developing the technical skills to identify patterns, explore business questions, and communicate meaningful insights.</p>
+          <div class="skills-block">
+            <h3 class="detail-heading">Technical skills</h3>
+            <ul class="skill-list">
+              <li><span>SQL</span><span class="skill-level">Developing</span></li>
+              <li><span>Exploratory data analysis</span><span class="skill-level">Developing</span></li>
+              <li><span>Excel</span><span class="skill-level">Intermediate</span></li>
+              <li><span>Visual communication</span><span class="skill-level">Established background</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="analytics-details">
+          <div class="professional-development">
+            <h3 class="detail-heading">Professional Development</h3>
+            <ul class="development-list">
+              <li>
+                <span class="development-course">DataCamp — Associate Data Analyst in SQL</span>
+                <span class="development-status">(In progress)</span>
+              </li>
+              <li>
+                <span class="development-course">DataCamp — SQL Fundamentals</span>
+                <span class="development-status">(In progress)</span>
+              </li>
+            </ul>
+          </div>
+          <div class="development-card" aria-label="Analytics projects are in development">
+            <p class="eyebrow">Portfolio status</p>
+            <h3>Projects in development</h3>
+            <p>Upcoming case studies will demonstrate SQL, data exploration, and visual communication through practical business questions.</p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-<script type="text/javascript" src="fullpage.js"></script>
+    <section class="creative section-wrap" id="creative-work" aria-labelledby="creative-title">
+      <div class="section-heading creative-heading">
+        <div>
+          <p class="eyebrow">Supporting experience</p>
+          <h2 id="creative-title">Selected Creative Work</h2>
+        </div>
+        <p class="creative-intro">My background in Communication Design informs how I organize information, solve problems, and communicate complex ideas. These selected projects showcase my experience in visual storytelling, digital design, and user-centered communication.</p>
+      </div>
+      <div class="work-grid">
+        <a class="work-card" href="food.html">
+          <img src="images/food.jpg" alt="Whole Foods Valentine’s Day banner advertisement">
+          <span>Whole Foods <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="work-card" href="cocoa.html">
+          <img src="images/cocoa/cocoa.jpg" alt="Cocoa Diner design project">
+          <span>Cocoa Diner <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="work-card" href="mascot.html">
+          <img src="images/mascot/mascot.jpg" alt="Mascot Madness Club design project">
+          <span>Mascot Madness Club <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="work-card" href="liver.html">
+          <img src="images/livers/liver.png" alt="The Regeneration design project">
+          <span>The Regeneration <span aria-hidden="true">↗</span></span>
+        </a>
+        <a class="work-card" href="nerds.html">
+          <img src="images/nerds/outdoorAd.jpg" alt="Nerds campaign design project">
+          <span>Nerds <span aria-hidden="true">↗</span></span>
+        </a>
+      </div>
+    </section>
 
+    <section class="about-strip section-wrap" id="about" aria-labelledby="about-title">
+      <p class="eyebrow">A little about me</p>
+      <div class="about-content">
+        <div class="about-copy">
+          <h2 id="about-title">Operations experience, analytical curiosity, and a designer’s eye for communicating clearly.</h2>
+          <p class="about-supporting">With a B.S. in Computer Science, a B.F.A. in Communication Design, and experience in park operations at Walt Disney World, I'm bringing together operational knowledge, creative problem-solving, and clear communication as I move into data analytics.</p>
+        </div>
+        <a class="text-link" href="about.html">More about me <span aria-hidden="true">↗</span></a>
+      </div>
+      <p class="about-degree">B.S. in Computer Science · B.F.A. in Communication Design</p>
+    </section>
 
-            
-<script type="text/javascript">
-    var myFullpage = new fullpage('#fullpage', {
-        anchors: ['firstPage', 'secondPage', '3rdPage', '4thPage', '5thPage', '6thPage', '7thPage', '8thPage', '9thPage', '10thPage'],
-        sectionsColor: ['#c8c3c8', '#c8c3c8', '#c8c3c8', '#c8c3c8', '#c8c3c8', '#c8c3c8', '#c8c3c8', '#c8c3c8', '#c8c3c8', '#c8c3c8'],
-        navigation: true,
-        navigationPosition: 'right',
-        navigationTooltips: ['Mascot Madness', 'Lahua Juice', 'The Regeneration', 'oreos', 'Ford', 'Whole Foods', 'Nerds', 'Cocoa Diner', 'Artificial Reality', 'Motion Graphics']
-    });
-</script>
+    <section class="contact-band section-wrap" id="contact" aria-labelledby="contact-title">
+      <div>
+        <p class="eyebrow">Have a question or opportunity?</p>
+        <h2 id="contact-title">Let’s start a conversation.</h2>
+        <p class="contact-supporting">I'm interested in opportunities in data analytics, business operations, and process improvement where I can combine analytical thinking with clear communication.</p>
+      </div>
+      <a class="contact-button" href="contact.html">Contact me <span aria-hidden="true">↗</span></a>
+    </section>
+  </main>
 
-    </div>
-    </div>
-</body>    
+  <footer class="site-footer section-wrap">
+    <span>© Kelsey Waughen</span>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+</body>
 </html>

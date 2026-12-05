@@ -1,249 +1,79 @@
-<!DOCTYPE HTML>
-<html>
+<!doctype html>
+<html lang="en">
 <head>
-	<title>Mascot Madness Club</title>
-
-	<!--[if lt IE 9]>
-		<script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
-	<![endif]-->
-	
-	<link href="styles.css" rel="stylesheet" type="text/css" />
-    <link rel="stylesheet" href="https://use.typekit.net/lpw8tvs.css">
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/3.7.0/animate.min.css">
-    
-    <link rel="icon" type="image/png" href="favicon_package_v0.16/favicon.ico">
-    
-    <link rel="apple-touch-icon" sizes="152x152" href="favicon_package_v0.16/apple-touch-icon.png">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon_package_v0.16/favicon-32x32.png">
-<link rel="icon" type="image/png" sizes="16x16" href="favicon_package_v0.16/favicon-16x16.png">
-<link rel="manifest" href="favicon_package_v0.16/site.webmanifest">
-<link rel="mask-icon" href="favicon_package_v0.16/safari-pinned-tab.svg" color="#5bbad5">
-<meta name="msapplication-TileColor" content="#da532c">
-<meta name="theme-color" content="#ffffff">
-    
-    <meta name="viewport" content="width=device-width"> 
-    
-    
-            <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>
-    
-    <script type="text/javascript">
-        
-	$(document).ready(function(){
-        $(".nav ul").slideToggle(0);
-        
-        $(".ham").show();
-        $(".close").hide();
-        $(".ham").click(function(){
-            $(".close").show();
-            $(".ham").hide();
-//		 slide up/down
-        $(".nav ul").slideToggle(1000);
-		
-	   });
-        
-        $(".close").click(function(){
-            $(".nav ul").slideToggle(1000);
-            $(".close").hide();
-            $(".ham").show();  
-        });
-	});
-
-
-    
-    </script>
-    
-    
-    <script>
-        var slideIndex = 1;
-showSlides(slideIndex);
-
-// Next/previous controls
-function plusSlides(n) {
-  showSlides(slideIndex += n);
-}
-
-// Thumbnail image controls
-function currentSlide(n) {
-  showSlides(slideIndex = n);
-}
-
-function showSlides(n) {
-  var i;
-  var slides = document.getElementsByClassName("mySlides");
-  var dots = document.getElementsByClassName("dot");
-  if (n > slides.length) {slideIndex = 1} 
-  if (n < 1) {slideIndex = slides.length}
-  for (i = 0; i < slides.length; i++) {
-      slides[i].style.display = "none"; 
-  }
-  for (i = 0; i < dots.length; i++) {
-      dots[i].className = dots[i].className.replace(" active", "");
-  }
-  slides[slideIndex-1].style.display = "block"; 
-  dots[slideIndex-1].className += " active";
-}
-    </script>
-    
-    
-     <!-- cdnjs -->
-    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.9/jquery.lazy.min.js"></script>
-    <script type="text/javascript" src="//cdnjs.cloudflare.com/ajax/libs/jquery.lazy/1.7.9/jquery.lazy.plugins.min.js"></script>
-                
-    <script>
-        
-    $(function() {
-        $('.lazy').Lazy();
-    });
- 
-    </script>
-    
-    
-    
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mascot Madness Club campaign by Kelsey Waughen.">
+  <title>Mascot Madness Club | Kelsey Waughen</title>
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="shortcut icon" href="favicon.ico">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="project.css">
+  <script src="navigation.js" defer></script>
 </head>
-
 <body>
-    <div id="liverContainer">
-<header class="liver">
-    <div id="top">
-        <div id="liverLogo">
-            <a href="index.html"><img src="images/SVG/Asset%202.svg"></a>
-        </div>
-        <div class="wrapper">
-         <div class="ham">
-                <img src="images/1x/ham.png">
-            </div>
-            <div class="close" style="display: none">
-                <img src="images/1x/close.png">
-            </div>
-            
-        </div>
-        <nav class="liver">
-            <ul>
-                <li><a href="index.html#secondPage">Work</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
-        </nav>
-    </div> 
-</header>
-    <div class="nav">
-                <ul>
-                <li><a href="index.html#secondPage">Work</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                </ul>
-            </div>
-
-        
-        
-    <div id="project">
-        <div id="title">
-            <h1>Mascot Madness Club</h1>
-        </div>
-        <div id="hero">
-            <img class="lazy" src="images/mascot/mascot.jpg">
-        </div>
-        <p>
-            Everyone at some point in their life has come in contact with a mascot but not everyone has experienced life on the inside. This 360 campaign is for mascots of any shape and size to come together and be a part of the Mascot Madness Club. By using club merchandise, social media and a coded website this encourages mascots to connect and share their stories.
-        </p>
-       <div id="but"> <a href="http://kucdinteractive.com/kwaughen/internship/kw_internSite/" target="_blank">View website</a></div>
-        <div id="column">
-            <div id="left">
-                <img class="lazy" src="images/mascot/towel.jpg">
-            </div>
-            <div id="right">
-                <img class="lazy" src="images/mascot/hat.jpg">
-            </div>
-        </div>
-        
-        <!-- Slideshow container -->
-<div class="slideshow-container">
-
-  <div class="mySlides fade animated fadeIn" style="display: block">
-    <img class="lazy" src="images/mascot/bottle.jpg"
-         style="width: 100%">
-  </div>
-
-  <div class="mySlides fade animated fadeIn" style="display: none">
-    <img class="lazy" src="images/mascot/mascotTweet1.png" style="width:55.5%">
-  </div>
-
-  <div class="mySlides fade animated fadeIn" style="display: none">
-    <img class="lazy" src="images/mascot/mascotTweet2.png" style="width:55.5%; margin: auto">
-  </div>
-    
-    <div class="mySlides fade animated fadeIn" style="display: none">
-    <img class="lazy" src="images/mascot/mascotTweet3.png" style="width:55.5%; margin: auto">
-  </div>
-    
-    <div class="mySlides fade animated fadeIn" style="display: none">
-    <img class="lazy" src="images/mascot/mascotTweet4.png" style="width:55.5%; margin: auto">
-  </div>
-    
-    <div class="mySlides fade animated fadeIn" style="display: none">
-    <img class="lazy" src="images/dev/dev.png" style="width:100%; margin: auto">
-  </div>
-    
-    <div class="mySlides fade animated fadeIn" style="display: none">
-    <img class="lazy" src="images/dev/mascot/Scan%20(1).jpeg" style="width:53%; margin: auto">
-  </div>
-    
-    <div class="mySlides fade animated fadeIn" style="display: none">
-    <img class="lazy" src="images/dev/mascot/Scan%202.jpeg" style="width:49.5%; margin: auto">
-  </div>
-    
-    <div class="mySlides fade animated fadeIn" style="display: none">
-    <img class="lazy" src="images/dev/mascot/Scan%203.jpeg" style="width:87.5%; margin: auto">
-  </div>
-    
-    <div class="mySlides fade animated fadeIn" style="display: none">
-    <img class="lazy" src="images/dev/mascot/Scan%204.jpeg" style="width:89.5%; margin: auto">
-  </div>
-    
-    <div class="mySlides fade animated fadeIn" style="display: none">
-    <img class="lazy" src="images/dev/mascot/Scan%205.jpeg" style="width:90.5%; margin: auto">
-  </div>
-    
-    <div class="mySlides fade animated fadeIn" style="display: none">
-    <img class="lazy" src="images/dev/mascot/Scan%206.jpeg" style="width:84%; margin: auto">
-  </div>
-    
-
-  <!-- Next and previous buttons -->
-  <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
-  <a class="next" onclick="plusSlides(1)">&#10095;</a>
-</div>
-<br>
-
-<!-- The dots/circles -->
-<div style="text-align:center">
-  <span class="dot" onclick="currentSlide(1)"></span> 
-  <span class="dot" onclick="currentSlide(2)"></span> 
-  <span class="dot" onclick="currentSlide(3)"></span> 
-    <span class="dot" onclick="currentSlide(4)"></span>
-    <span class="dot" onclick="currentSlide(5)"></span>
-    <span class="dot" onclick="currentSlide(6)"></span>
-    <span class="dot" onclick="currentSlide(7)"></span>
-    <span class="dot" onclick="currentSlide(8)"></span>
-    <span class="dot" onclick="currentSlide(9)"></span>
-    <span class="dot" onclick="currentSlide(10)"></span>
-    <span class="dot" onclick="currentSlide(11)"></span>
-    <span class="dot" onclick="currentSlide(12)"></span>
- 
-</div>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Kelsey Waughen, home"><span>KW<span class="lettermark-period">.</span></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="site-navigation">
+      <span aria-hidden="true"></span><span aria-hidden="true"></span><span aria-hidden="true"></span>
+    </button>
+    <nav id="site-navigation" class="primary-nav" aria-label="Main navigation"><a href="index.html#experience">Experience</a><a href="index.html#analytics">Data &amp; Analytics</a><a href="index.html#creative-work">Creative Work</a><a href="about.html">About</a><a class="nav-contact" href="contact.html">Contact <span aria-hidden="true">↗</span></a></nav>
+  </header>
+  <main class="project-page" id="main-content" tabindex="-1">
+    <section class="project-heading section-wrap" aria-labelledby="project-title">
+      <a class="project-back" href="index.html#creative-work"><span aria-hidden="true">←</span> Back to creative work</a>
+      <p class="eyebrow project-eyebrow">Selected Creative Work <span aria-hidden="true">/</span> 03</p>
+      <h1 id="project-title">Mascot Madness Club</h1>
+      <p class="project-subtitle">A place for mascots to share their stories.</p>
+      <dl class="project-meta">
+        <div><dt>Project type</dt><dd>360 campaign</dd></div>
+        <div><dt>Discipline</dt><dd>Campaign design</dd></div>
+        <div><dt>Deliverable</dt><dd>Merchandise, social media, coded website</dd></div>
+      </dl>
+    </section>
+    <figure class="project-artwork section-wrap"><img class="project-media project-media--landscape" src="images/mascot/mascot.jpg" alt="Mascot Madness Club campaign artwork"></figure>
+    <section class="project-overview section-wrap" aria-labelledby="overview-title">
+      <div class="overview-heading"><p class="eyebrow">Project overview</p><h2 id="overview-title">Bringing mascot stories together.</h2></div>
+      <div class="overview-copy">
+        <p>A 360 campaign inviting mascots of every kind to connect and share their stories through club merchandise, social media, and a coded website.</p>
+        <a class="contact-button" href="http://kucdinteractive.com/kwaughen/internship/kw_internSite/" target="_blank" rel="noopener noreferrer">View website <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+    <div class="project-image-row section-wrap" aria-label="Mascot Madness Club merchandise">
+      <figure><img class="project-media project-media--landscape" src="images/mascot/towel.jpg" alt="Mascot Madness Club towel"></figure>
+      <figure><img class="project-media project-media--landscape" src="images/mascot/hat.jpg" alt="Mascot Madness Club hat"></figure>
     </div>
-        <footer>
-            <div id="options">
-                <div id="home">
-                    <h2><a href="index.html#secondPage">Home</a></h2>
-                </div>
-                <div id="new">
-                    <h2><a href="lahua.html">Next Project</a></h2>
-                </div>
-            </div>
-        </footer>
-</div>
+    <section class="project-gallery" aria-label="More Mascot Madness Club campaign work">
+      <div class="project-carousel" aria-roledescription="carousel">
+        <figure class="project-slide"><img class="project-media project-media--landscape" src="images/mascot/bottle.jpg" alt="Mascot Madness Club bottle"></figure>
+        <figure class="project-slide" hidden><img class="project-media project-media--portrait" src="images/mascot/mascotTweet1.png" alt="Mascot Madness Club social media post"></figure>
+        <figure class="project-slide" hidden><img class="project-media project-media--portrait" src="images/mascot/mascotTweet2.png" alt="Mascot Madness Club social media post"></figure>
+        <figure class="project-slide" hidden><img class="project-media project-media--portrait" src="images/mascot/mascotTweet3.png" alt="Mascot Madness Club social media post"></figure>
+        <figure class="project-slide" hidden><img class="project-media project-media--portrait" src="images/mascot/mascotTweet4.png" alt="Mascot Madness Club social media post"></figure>
+        <figure class="project-slide" hidden><img class="project-media project-media--landscape" src="images/dev/dev.png" alt="Mascot Madness Club website design"></figure>
+        <figure class="project-slide" hidden><img class="project-media project-media--portrait" src="images/dev/mascot/Scan%20(1).jpeg" alt="Mascot Madness Club website design sketch"></figure>
+        <figure class="project-slide" hidden><img class="project-media project-media--portrait" src="images/dev/mascot/Scan%202.jpeg" alt="Mascot Madness Club website design sketch"></figure>
+        <figure class="project-slide" hidden><img class="project-media project-media--landscape" src="images/dev/mascot/Scan%203.jpeg" alt="Mascot Madness Club website design sketch"></figure>
+        <figure class="project-slide" hidden><img class="project-media project-media--landscape" src="images/dev/mascot/Scan%204.jpeg" alt="Mascot Madness Club website design sketch"></figure>
+        <figure class="project-slide" hidden><img class="project-media project-media--landscape" src="images/dev/mascot/Scan%205.jpeg" alt="Mascot Madness Club website design sketch"></figure>
+        <figure class="project-slide" hidden><img class="project-media project-media--landscape" src="images/dev/mascot/Scan%206.jpeg" alt="Mascot Madness Club website design sketch"></figure>
+        <button class="carousel-arrow carousel-arrow--previous" type="button" aria-label="Previous image" data-carousel-previous>←</button>
+        <button class="carousel-arrow carousel-arrow--next" type="button" aria-label="Next image" data-carousel-next>→</button>
+      </div>
+      <div class="project-dots" aria-label="Choose a campaign image">
+        <button type="button" aria-label="Show image 1"></button><button type="button" aria-label="Show image 2"></button><button type="button" aria-label="Show image 3"></button><button type="button" aria-label="Show image 4"></button><button type="button" aria-label="Show image 5"></button><button type="button" aria-label="Show image 6"></button><button type="button" aria-label="Show image 7"></button><button type="button" aria-label="Show image 8"></button><button type="button" aria-label="Show image 9"></button><button type="button" aria-label="Show image 10"></button><button type="button" aria-label="Show image 11"></button><button type="button" aria-label="Show image 12"></button>
+      </div>
+    </section>
+    <nav class="project-navigation section-wrap" aria-label="Project navigation">
+      <a href="cocoa.html"><span class="project-arrow" aria-hidden="true">←</span><span>Previous project: Cocoa Diner</span></a>
+      <a href="liver.html"><span>Next project: The Regeneration</span><span class="project-arrow" aria-hidden="true">→</span></a>
+    </nav>
+  </main>
+  <footer class="site-footer section-wrap"><span>© Kelsey Waughen</span><a href="index.html">Back to home ↑</a></footer>
+  <script src="project.js" defer></script>
 </body>
-
 </html>
