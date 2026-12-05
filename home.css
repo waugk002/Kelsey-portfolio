@@ -102,6 +102,13 @@ a {
   transition: color .18s ease;
 }
 
+.primary-nav a[aria-current="page"] {
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 1.5px;
+  text-underline-offset: .35rem;
+}
+
 .menu-toggle {
   display: none;
 }
