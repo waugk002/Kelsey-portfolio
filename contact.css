@@ -72,9 +72,10 @@
   color: var(--accent-dark);
 }
 
-.social-links a span {
+.social-links a .icon-arrow {
   color: var(--accent);
-  font-size: 1.05rem;
+  width: 1.05rem;
+  height: 1.05rem;
 }
 
 .contact-form {

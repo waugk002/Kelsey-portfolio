@@ -36,6 +36,14 @@ a {
   color: inherit;
 }
 
+.icon-arrow {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  flex: 0 0 auto;
+  vertical-align: -.12em;
+}
+
 .skip-link {
   position: fixed;
   top: .75rem;
@@ -230,9 +238,10 @@ a {
   white-space: nowrap;
 }
 
-.text-link span {
+.text-link .icon-arrow {
   color: var(--accent);
-  font-size: 1.1rem;
+  width: 1.1rem;
+  height: 1.1rem;
 }
 
 .hero-note {
@@ -530,7 +539,7 @@ a {
   font-weight: 700;
 }
 
-.work-card > span span {
+.work-card > span .icon-arrow {
   color: var(--accent);
 }
 
@@ -647,6 +656,10 @@ a {
   min-height: 24px;
   align-items: center;
   text-decoration: none;
+}
+
+.site-footer a .icon-arrow {
+  margin-left: .25rem;
 }
 
 :focus-visible {

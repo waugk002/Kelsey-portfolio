@@ -17,7 +17,7 @@
   text-decoration: none;
 }
 
-.project-back span,
+.project-back .icon-arrow,
 .project-navigation .project-arrow {
   color: var(--accent);
 }
@@ -183,6 +183,7 @@
 
 .carousel-arrow:hover,
 .carousel-arrow:focus-visible { border-color: var(--accent); }
+.carousel-arrow .icon-arrow { width: 1em; height: 1em; }
 .carousel-arrow--previous { left: .75rem; }
 .carousel-arrow--next { right: .75rem; }
 
